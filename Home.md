@@ -4,6 +4,6 @@
 |-----|----|-----|-----|
 |1.|Abhishek|hubli|playing|
 |2.|anjum|hubli|sleeping|
-|3.|Amrita|dharwad|dance|
+|3.|Amruta|dharwad|dance|
 |4.|Aditya|hubli|sleeping|
 
